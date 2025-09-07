@@ -1,0 +1,14 @@
+{
+  "name": "pnpm-run-bug-repr",
+  "version": "1.0.0",
+  "description": "Repo for reproducing pnpm run bug",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:with-bug": "pnpm run -s start",
+    "start:without-bug": "npm run -s start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
